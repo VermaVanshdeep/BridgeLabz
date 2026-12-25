@@ -1,0 +1,20 @@
+package controlflow.level1;
+
+import java.util.Scanner;
+
+// Class to count down from user input to 1 using a while loop
+public class RocketCountdownWhile {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter countdown starting number: ");
+        int counter = input.nextInt();
+
+        while (counter >= 1) {
+            System.out.println(counter);
+            counter--;
+        }
+
+        input.close();
+    }
+}
