@@ -11,5 +11,5 @@ Daily practice and assignments from the Capgemini training.
 | Date | Topic folder | Work done | Issues faced |
 | :--- | :--- | :--- | :--- |
 | 24-12-2026 | practiceproblems | Practice programs | None |
-| 24-12-2026 | programmingelement | Level 1 & Level 2 Practice Programs | None |
-| 25-12-2026 | controlflow | Level 1, Level 2 & Level 3 Practice Programs | None |
+| 24-12-2026 | programmingelement | Level 1 & Level 2 Practice Programs | Integer division truncation in formula; fixed by typecasting to `double`. |
+| 25-12-2026 | controlflow | Level 1, Level 2 & Level 3 Practice Programs | Infinite loop in `while` and package mismatch after Maven migration; fixed loop condition and updated package declarations. |
