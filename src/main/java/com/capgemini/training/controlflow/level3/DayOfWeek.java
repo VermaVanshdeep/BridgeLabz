@@ -1,4 +1,4 @@
-package controlflow.level3;
+package com.capgemini.training.controlflow.level3;
 
 // Class to compute the day of the week using Gregorian calendar formulas via command-line arguments
 public class DayOfWeek {

@@ -1,4 +1,4 @@
-package programmingelements.level1;
+package com.capgemini.training.programmingelement.level1;
 
 // Class to compute the volume of Earth in cubic km and cubic miles
 public class EarthVolumeCalculator {

@@ -1,4 +1,4 @@
-package programmingelements.level1;
+package com.capgemini.training.programmingelement.level1;
 
 // Class to convert a fixed distance of 10.8 km to miles
 public class KmToMilesFixed {

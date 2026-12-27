@@ -1,4 +1,4 @@
-package programmingelements.level1;
+package com.capgemini.training.programmingelement.level1;
 
 // Class to calculate Harry's age based on birth year and current year
 public class HarryAgeCalculator {

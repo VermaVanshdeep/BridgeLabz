@@ -1,4 +1,4 @@
-package practiceproblems;
+package com.capgemini.training.practiceproblems;
 
 import java.util.Scanner;
 

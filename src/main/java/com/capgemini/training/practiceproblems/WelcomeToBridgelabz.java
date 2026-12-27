@@ -1,4 +1,4 @@
-package practiceproblems;
+package com.capgemini.training.practiceproblems;
 
 // Class to display the welcome message
 public class WelcomeToBridgelabz {

@@ -1,4 +1,4 @@
-package programmingelements.level1;
+package com.capgemini.training.programmingelement.level1;
 
 // Class to divide pens equally among students and find the remainder
 public class PenDistribution {

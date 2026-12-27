@@ -1,4 +1,4 @@
-package programmingelements.level1;
+package com.capgemini.training.programmingelement.level1;
 
 // Class to calculate Sam's average percentage mark in PCM
 public class SamPcmAverage {

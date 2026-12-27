@@ -1,4 +1,4 @@
-package controlflow.level1;
+package com.capgemini.training.controlflow.level1;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package controlflow.level1;
+package com.capgemini.training.controlflow.level1;
 
 // Class to check if a given month and day (via command-line args) fall in Spring Season
 public class SpringSeason {
