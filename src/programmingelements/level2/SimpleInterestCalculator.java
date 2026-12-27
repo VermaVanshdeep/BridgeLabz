@@ -1,0 +1,25 @@
+package programmingelements.level2;
+
+import java.util.Scanner;
+
+// Class to calculate Simple Interest
+public class SimpleInterestCalculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter Principal amount: ");
+        double principal = input.nextDouble();
+
+        System.out.print("Enter Rate of Interest: ");
+        double rate = input.nextDouble();
+
+        System.out.print("Enter Time (in years): ");
+        double time = input.nextDouble();
+
+        double simpleInterest = (principal * rate * time) / 100.0;
+
+        System.out.println("The Simple Interest is " + simpleInterest + " for Principal " +
+                principal + ", Rate of Interest " + rate + " and Time " + time);
+        input.close();
+    }
+}

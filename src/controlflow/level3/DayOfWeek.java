@@ -19,4 +19,4 @@ public class DayOfWeek {
 
         System.out.println(d0);
     }
-}s
+}
